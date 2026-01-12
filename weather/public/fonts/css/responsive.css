@@ -1,0 +1,230 @@
+/* =====================================
+   RESPONSIVE DESIGN – WEATHER WEBSITE
+===================================== */
+
+/* ---------- EXTRA SMALL DEVICES (phones < 360px) ---------- */
+@media (max-width: 360px) {
+    body {
+        padding: 0.5rem;
+    }
+
+    .weather-app {
+        max-width: 100%;
+        padding: 1.2rem;
+        border-radius: 10px;
+    }
+
+    .header h1 {
+        font-size: 1.6rem;
+    }
+
+    .search-container input {
+        font-size: 0.9rem;
+    }
+
+    .temperature {
+        font-size: 2.6rem;
+    }
+
+    .weather-icon {
+        width: 80px;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .forecast-card {
+        min-width: 70px;
+        padding: 0.6rem;
+    }
+
+    .forecast-card img {
+        width: 28px;
+    }
+}
+
+/* ---------- SMALL DEVICES (phones) ---------- */
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .weather-app {
+        max-width: 100%;
+        padding: 1.5rem;
+    }
+
+    .header p {
+        font-size: 0.8rem;
+    }
+
+    .search-container {
+        padding: 0.4rem;
+    }
+
+    .search-container button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .temperature {
+        font-size: 3rem;
+    }
+
+    .forecast-list {
+        gap: 0.6rem;
+    }
+
+    .footer {
+        font-size: 0.7rem;
+    }
+}
+
+/* ---------- MEDIUM DEVICES (tablets) ---------- */
+@media (min-width: 481px) and (max-width: 768px) {
+    body {
+        padding: 1.5rem;
+    }
+
+    .weather-app {
+        max-width: 520px;
+        padding: 2rem;
+    }
+
+    .header h1 {
+        font-size: 2.1rem;
+    }
+
+    .temperature {
+        font-size: 3.8rem;
+    }
+
+    .details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .forecast-card {
+        min-width: 100px;
+    }
+}
+
+/* ---------- LARGE DEVICES (laptops) ---------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+    body {
+        padding: 2rem;
+    }
+
+    .weather-app {
+        max-width: 600px;
+    }
+
+    .header h1 {
+        font-size: 2.3rem;
+    }
+
+    .temperature {
+        font-size: 4rem;
+    }
+
+    .forecast-card {
+        min-width: 110px;
+    }
+}
+
+/* ---------- EXTRA LARGE DEVICES (desktops) ---------- */
+@media (min-width: 1025px) {
+    body {
+        padding: 3rem;
+    }
+
+    .weather-app {
+        max-width: 680px;
+        padding: 2.5rem;
+    }
+
+    .header h1 {
+        font-size: 2.6rem;
+    }
+
+    .temperature {
+        font-size: 4.5rem;
+    }
+
+    .details {
+        gap: 1.3rem;
+    }
+
+    .forecast-card {
+        min-width: 120px;
+        padding: 1rem;
+    }
+}
+
+/* ---------- ULTRA WIDE SCREENS ---------- */
+@media (min-width: 1440px) {
+    body {
+        justify-content: center;
+    }
+
+    .weather-app {
+        max-width: 760px;
+    }
+}
+
+/* =====================================
+   ORIENTATION HANDLING
+===================================== */
+@media (orientation: landscape) and (max-height: 480px) {
+    body {
+        align-items: flex-start;
+    }
+
+    .weather-app {
+        margin-top: 1rem;
+    }
+
+    .forecast {
+        margin-top: 1.2rem;
+    }
+}
+
+/* =====================================
+   ACCESSIBILITY IMPROVEMENTS
+===================================== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* =====================================
+   DARK / LIGHT THEME SUPPORT
+===================================== */
+@media (prefers-color-scheme: light) {
+    body {
+        background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+        color: #0f172a;
+    }
+
+    .weather-app {
+        background: rgba(255, 255, 255, 0.75);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .search-container {
+        background: rgba(0, 0, 0, 0.05);
+    }
+
+    .detail-card,
+    .forecast-card {
+        background: rgba(0, 0, 0, 0.05);
+    }
+
+    .footer {
+        color: #334155;
+    }
+}

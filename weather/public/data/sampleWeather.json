@@ -1,0 +1,85 @@
+{
+  "Headline": {
+    "EffectiveDate": "2026-01-12T07:00:00+05:30",
+    "Text": "Warm weather expected over the next few days",
+    "Category": "heat",
+    "Severity": 3
+  },
+  "DailyForecasts": [
+    {
+      "Date": "2026-01-12T07:00:00+05:30",
+      "Temperature": {
+        "Minimum": { "Value": 22, "Unit": "C" },
+        "Maximum": { "Value": 32, "Unit": "C" }
+      },
+      "Day": {
+        "Icon": 1,
+        "IconPhrase": "Sunny"
+      },
+      "Night": {
+        "Icon": 33,
+        "IconPhrase": "Clear"
+      }
+    },
+    {
+      "Date": "2026-01-13T07:00:00+05:30",
+      "Temperature": {
+        "Minimum": { "Value": 23, "Unit": "C" },
+        "Maximum": { "Value": 33, "Unit": "C" }
+      },
+      "Day": {
+        "Icon": 3,
+        "IconPhrase": "Partly sunny"
+      },
+      "Night": {
+        "Icon": 34,
+        "IconPhrase": "Mostly clear"
+      }
+    },
+    {
+      "Date": "2026-01-14T07:00:00+05:30",
+      "Temperature": {
+        "Minimum": { "Value": 24, "Unit": "C" },
+        "Maximum": { "Value": 31, "Unit": "C" }
+      },
+      "Day": {
+        "Icon": 6,
+        "IconPhrase": "Mostly cloudy"
+      },
+      "Night": {
+        "Icon": 38,
+        "IconPhrase": "Mostly cloudy"
+      }
+    },
+    {
+      "Date": "2026-01-15T07:00:00+05:30",
+      "Temperature": {
+        "Minimum": { "Value": 22, "Unit": "C" },
+        "Maximum": { "Value": 30, "Unit": "C" }
+      },
+      "Day": {
+        "Icon": 12,
+        "IconPhrase": "Showers"
+      },
+      "Night": {
+        "Icon": 39,
+        "IconPhrase": "Partly cloudy w/ showers"
+      }
+    },
+    {
+      "Date": "2026-01-16T07:00:00+05:30",
+      "Temperature": {
+        "Minimum": { "Value": 21, "Unit": "C" },
+        "Maximum": { "Value": 29, "Unit": "C" }
+      },
+      "Day": {
+        "Icon": 7,
+        "IconPhrase": "Cloudy"
+      },
+      "Night": {
+        "Icon": 35,
+        "IconPhrase": "Partly cloudy"
+      }
+    }
+  ]
+}

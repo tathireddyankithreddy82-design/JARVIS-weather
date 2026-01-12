@@ -1,0 +1,171 @@
+/* =========================================
+   THEME SYSTEM – WEATHER WEBSITE
+========================================= */
+
+/* -------------------------------
+   DEFAULT (DARK THEME)
+-------------------------------- */
+:root {
+    --bg-main: linear-gradient(135deg, #0f172a, #020617);
+    --app-bg: rgba(255, 255, 255, 0.12);
+    --card-bg: rgba(255, 255, 255, 0.18);
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --primary: #1e90ff;
+    --secondary: #0b3d91;
+    --border-color: rgba(255, 255, 255, 0.15);
+    --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* -------------------------------
+   LIGHT THEME
+-------------------------------- */
+[data-theme="light"] {
+    --bg-main: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    --app-bg: rgba(255, 255, 255, 0.75);
+    --card-bg: rgba(0, 0, 0, 0.05);
+    --text-main: #0f172a;
+    --text-muted: #334155;
+    --primary: #2563eb;
+    --secondary: #1e40af;
+    --border-color: rgba(0, 0, 0, 0.1);
+    --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* -------------------------------
+   OCEAN BLUE THEME
+-------------------------------- */
+[data-theme="ocean"] {
+    --bg-main: linear-gradient(135deg, #0ea5e9, #0369a1);
+    --app-bg: rgba(255, 255, 255, 0.2);
+    --card-bg: rgba(255, 255, 255, 0.25);
+    --text-main: #ffffff;
+    --text-muted: #e0f2fe;
+    --primary: #38bdf8;
+    --secondary: #0ea5e9;
+}
+
+/* -------------------------------
+   SUNSET THEME
+-------------------------------- */
+[data-theme="sunset"] {
+    --bg-main: linear-gradient(135deg, #fb7185, #f97316);
+    --app-bg: rgba(255, 255, 255, 0.2);
+    --card-bg: rgba(255, 255, 255, 0.25);
+    --text-main: #ffffff;
+    --text-muted: #ffedd5;
+    --primary: #facc15;
+    --secondary: #f97316;
+}
+
+/* =========================================
+   GLOBAL THEME APPLICATION
+========================================= */
+body {
+    background: var(--bg-main);
+    color: var(--text-main);
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+.weather-app {
+    background: var(--app-bg);
+    box-shadow: var(--shadow-soft);
+    transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Cards */
+.detail-card,
+.forecast-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    transition: background 0.4s ease, border 0.4s ease;
+}
+
+/* Text */
+.header p,
+.description,
+.footer,
+.detail-info h4,
+.forecast-card .day {
+    color: var(--text-muted);
+}
+
+/* Buttons */
+.search-container button {
+    background: var(--primary);
+}
+
+.search-container button:hover {
+    background: var(--secondary);
+}
+
+/* Links */
+.footer a {
+    color: var(--primary);
+}
+
+/* =========================================
+   THEME SWITCHER UI
+========================================= */
+.theme-switcher {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    gap: 0.4rem;
+}
+
+.theme-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.4);
+    transition: transform 0.2s ease;
+}
+
+.theme-btn:hover {
+    transform: scale(1.1);
+}
+
+.theme-btn.dark {
+    background: #020617;
+}
+
+.theme-btn.light {
+    background: #f8fafc;
+}
+
+.theme-btn.ocean {
+    background: linear-gradient(135deg, #0ea5e9, #0369a1);
+}
+
+.theme-btn.sunset {
+    background: linear-gradient(135deg, #fb7185, #f97316);
+}
+
+/* =========================================
+   ACCESSIBILITY & PREFERENCES
+========================================= */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
+
+/* =========================================
+   SMOOTH FADE ON THEME CHANGE
+========================================= */
+.theme-fade {
+    animation: themeFade 0.4s ease;
+}
+
+@keyframes themeFade {
+    from {
+        opacity: 0.7;
+    }
+    to {
+        opacity: 1;
+    }
+}

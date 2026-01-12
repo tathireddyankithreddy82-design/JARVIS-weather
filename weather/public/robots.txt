@@ -1,0 +1,12 @@
+User-agent: *
+User-agent: Yandex
+Disallow: /search
+Allow: /search/about
+Allow: /search/howsearchworks
+Disallow: /sdch
+Disallow: /groups
+Disallow: /index.html
+Disallow: /
+Allow: /?hl=
+# ... many specific allow/disallow rules ...
+Sitemap: https://www.google.com/sitemap.xml
